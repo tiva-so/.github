@@ -64,6 +64,10 @@ A first version of the SDK and an example app. You can connect an app you built 
 
 Tiva runs in the browser today. A macOS app and a Chrome extension are coming soon.
 
+## We're hiring
+
+We're looking for people to build Tiva with us. If that sounds like you, write to [hello@tiva.so](mailto:hello@tiva.so).
+
 ---
 
 <div align="center">
