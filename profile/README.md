@@ -5,7 +5,6 @@
 ### The CRM with big data behind it.
 
 Tiva pairs your relationships with a living datapool of verified companies and legal entities.
-Every inbox, every contact – enriched and up to date.
 
 [Website](https://tiva.ai) · [Sign in](https://app.tiva.ai/login) · [Join the waitlist](https://www.tiva.so) · [Integrations](https://tiva.ai/integrations) · [Contact](mailto:contact@tiva.ai)
 
@@ -13,50 +12,47 @@ Every inbox, every contact – enriched and up to date.
 
 ---
 
-## What is Tiva?
+## What Tiva is
 
-Tiva is a network-first CRM for individuals and teams. It brings every contact from your mailboxes, calendars and messengers into one place, enriches them with company and role data, and tells you **who knows whom – and when you last spoke**.
+Tiva is a CRM built around your network, for individuals and for teams. It pulls the contacts out of your mailboxes, calendars and messengers into one place and adds company and role data to each of them. For any contact you can see who on your team knows them and when you last spoke.
 
-No more spreadsheets, sticky notes, scattered address books or legacy CRMs that nobody keeps up to date.
+It replaces the spreadsheets, sticky notes and address books that people use when their old CRM falls out of date.
 
 ## How it works
 
-**01 · Centralize** – *A new home for all your contacts*
-- Connect Gmail, Outlook / IMAP, Google Calendar, LinkedIn and WhatsApp
-- Automatic enrichment: position, company, legal entity, connection date
-- Duplicate detection with merge suggestions
+### Centralize
 
-**02 · Organize** – *Full visibility over your network*
-- Search and filter by tags, industry, location and calendar events
-- Dynamic lists that update themselves when new contacts match
-- Map view of people and companies
+Connect Gmail, Outlook or any IMAP mailbox, Google Calendar, LinkedIn and WhatsApp. Tiva fills in position, company, legal entity and connection date for each contact, and suggests merges when it finds duplicates.
 
-**03 · Supercharge** – *Reach out at the right time*
-- Alerts for job changes, funding news and follow-ups
-- Calendar that prepares you for every meeting: attendee context, past conversations, open to-dos
-- **Ask Tiva** – an AI assistant that searches your network, summarizes threads and drafts follow-ups, and always asks before it changes anything
+### Organize
 
-## Built for
+Search and filter by tag, industry, location or calendar event. Dynamic lists update themselves when a new contact matches their criteria, and a map view shows where people and companies are.
 
-| Investors & VCs | Startups | Teams |
+### Reach out at the right time
+
+Set alerts for job changes, funding news or follow-ups you owe someone. Before a meeting, the calendar shows who's attending, what you last talked about and which to-dos are still open.
+
+The built-in assistant, Ask Tiva, searches your network, summarizes email threads and drafts follow-ups. It asks before it changes anything.
+
+## Who uses it
+
+| Investors and VCs | Startups | Teams |
 | --- | --- | --- |
-| Deal flow, LP relations, portfolio support, due diligence | Fundraising, hiring, partnerships, PR | Pool your team network, find the warmest intro path, share lists with access control |
+| Deal flow, LP relations, portfolio support, due diligence | Fundraising, hiring, partnerships, PR | Pool the team's network, find the warmest path to an intro, share lists with access control |
 
-## Your data stays yours
+## Your data
 
-- You are our only customer: no ads, no sale of personal data – Tiva earns subscription revenue only
-- Mail content and credentials are encrypted at rest and in transit, and separated per workspace
-- Delete your data or revoke permissions at any time
+Tiva makes money from subscriptions only. We don't show ads and we don't sell personal data. Mail content and credentials are encrypted at rest and in transit and kept separate per workspace. You can delete your data or revoke access at any time.
 
 ## Platforms
 
-Web app · macOS app *(coming soon)* · Chrome extension *(coming soon)*
+Tiva runs in the browser today. A macOS app and a Chrome extension are coming soon.
 
 ---
 
 <div align="center">
 
-**We're opening access step by step.** Want in early? [Join the waitlist](https://www.tiva.so) or write to [contact@tiva.ai](mailto:contact@tiva.ai).
+We're opening access step by step. To get in early, [join the waitlist](https://www.tiva.so) or write to [contact@tiva.ai](mailto:contact@tiva.ai).
 
 [LinkedIn](https://www.linkedin.com/company/tiva-so) · [X / Twitter](https://twitter.com/TivaCRM) · [Medium](https://medium.com/@tiva.so)
 
