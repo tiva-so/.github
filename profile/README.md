@@ -44,6 +44,22 @@ The built-in assistant, Ask Tiva, searches your network, summarizes email thread
 
 Tiva makes money from subscriptions only. We don't show ads and we don't sell personal data. Mail content and credentials are encrypted at rest and in transit and kept separate per workspace. You can delete your data or revoke access at any time.
 
+## Tiva Apps
+
+Anyone can extend Tiva with their own software. An app is a small web service, built with the Tiva App SDK (`@tiva/app-sdk`), that gives Tiva's AI agent new abilities. You define tools in a few lines of TypeScript, such as "look up an invoice", "create a ticket" or "sync this contact to our ERP". The Captain and its threads can then use them in conversation, under the same approvals, permissions and audit log as Tiva's built-in tools. An app only sees what you allow it to see, and anything that writes data asks you first.
+
+### Available today
+
+A first version of the SDK and an example app. You can connect an app you built yourself to your agent and use its tools in the Captain chat.
+
+### Coming soon
+
+- One-click install. Apps describe themselves in a manifest and install through a consent screen that shows exactly which data they can access. Signed tokens replace manually copied keys.
+- An app API and events. Apps will be able to read and write people, companies and lists, react to changes through webhooks, and add their own results to Tiva's search.
+- Apps inside Tiva. Apps get their own pages in the sidebar, panels on person and company records, and interactive views in the chat. They use Tiva's UI kit, so they look like the rest of the product.
+- Developer tools: an npm package, a starter template and a `create-tiva-app` CLI that gets you from an idea to a running app in minutes.
+- The Tiva App Store, where you can find, review and install apps from Tiva and its partners. Paid apps and payouts for creators will follow later.
+
 ## Platforms
 
 Tiva runs in the browser today. A macOS app and a Chrome extension are coming soon.
